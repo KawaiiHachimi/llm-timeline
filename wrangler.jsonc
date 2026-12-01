@@ -1,0 +1,13 @@
+{
+  "name": "llm-timeline",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    {
+      "pattern": "llm.kawaii.cv",
+      "custom_domain": true
+    }
+  ]
+}

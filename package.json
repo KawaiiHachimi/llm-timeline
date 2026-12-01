@@ -1,0 +1,10 @@
+{
+  "name": "llm-timeline",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "validate": "node scripts/validate.mjs && node --check public/app.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npm run validate && npx wrangler deploy"
+  }
+}
