@@ -117,3 +117,35 @@ body{
   .hero{margin-bottom:12px}
   .panel{border:0}
 }
+
+/* Single-row primary toolbar; advanced controls stay in a collapsed popover. */
+.main-toolbar{position:relative;display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin-bottom:13px;isolation:isolate;z-index:5}
+.main-toolbar>.search{flex:1 1 150px;min-width:0;height:38px}
+.main-toolbar>select,.main-toolbar>.iconbutton,.main-toolbar>.filters>summary{height:38px;flex-shrink:0}
+.main-toolbar>.filters{flex:0 0 auto;min-width:0}
+.main-toolbar>.filters>summary{display:flex;align-items:center;justify-content:center;gap:6px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font-size:inherit;font-weight:400;white-space:nowrap}
+.main-toolbar>.filters[open]>summary{border-color:var(--accent-ui);color:var(--accent-ui)}
+.main-toolbar>.filters>summary:hover{color:var(--accent-ui)}
+.main-toolbar .filterpanel{position:absolute;top:calc(100% + 7px);left:0;right:0;z-index:10;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 26px #0001}
+.main-toolbar .advanced{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.main-toolbar .match{flex:0 0 auto;padding:0}
+.main-toolbar .match:empty{display:none}
+.main-toolbar>.iconbutton{margin-left:auto}
+.main-toolbar .search svg,.main-toolbar .iconbutton svg,.main-toolbar .filters summary svg{width:19px;height:19px;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:700px){
+  .hero .summaryline{margin-left:0}
+  .main-toolbar{gap:5px}
+  .main-toolbar>.search{flex:1 1 75px;min-width:0;padding:0 7px;height:34px}
+  .main-toolbar>.search input{font-size:12px}
+  .main-toolbar>select,.main-toolbar>.iconbutton,.main-toolbar>.filters>summary{height:34px}
+  .main-toolbar>select{max-width:100px;padding:5px 4px}
+  .main-toolbar>.filters>summary{padding:0 6px;font-size:12px;gap:3px}
+  .main-toolbar>.filters>summary::after{display:none}
+  .main-toolbar .search svg,.main-toolbar .filters summary svg,.main-toolbar .iconbutton svg{width:17px;height:17px}
+  .main-toolbar .match{display:none}
+}
+@media(max-width:390px){
+  .main-toolbar{flex-wrap:wrap}
+  .main-toolbar>.search{flex-basis:100%;min-width:100%}
+}
+@media print{.main-toolbar{display:none!important}}
