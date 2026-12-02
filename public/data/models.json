@@ -6,7 +6,7 @@
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
     "G": {"n": "Google", "s": "Gemini / Gemma", "r": "US", "c": "#4285e9"},
     "M": {"n": "Meta", "s": "Llama / Muse", "r": "US", "c": "#8163d8"},
-    "X": {"n": "xAI", "s": "Grok", "r": "US", "c": "#7b879a"},
+    "X": {"n": "SpaceXSI", "s": "Grok / xAI", "r": "US", "c": "#7b879a"},
     "N": {"n": "NVIDIA", "s": "Nemotron", "r": "US", "c": "#52954a"},
     "S": {"n": "Microsoft", "s": "Phi / MAI", "r": "US", "c": "#217eb4"},
     "B": {"n": "Amazon", "s": "Nova / Titan", "r": "US", "c": "#ab752f"},
