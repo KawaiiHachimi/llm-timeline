@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -218,10 +218,13 @@
     "hy4-history": ["Tencent · Hy4 权重提交历史", "https://huggingface.co/tencent/Hy4/commits/main"],
     "hy4-preview-release": ["腾讯 · Hy4 preview 发布公告", "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/"],
     "hy4-preview-card": ["Tencent · Hy4-preview 模型卡", "https://huggingface.co/tencent/Hy4-preview"],
-    "glm54-official": ["Z.ai · GLM-5.4 官方技术说明", "https://docs.z.ai/guides/llm/glm-5.4"]
+    "glm54-official": ["Z.ai · GLM-5.4 官方技术说明", "https://docs.z.ai/guides/llm/glm-5.4"],
+    "step5-final-release": ["StepFun · Introducing Step 5", "https://www.stepfun.com/step-5/"],
+    "step5-gateway-release": ["Vercel AI Gateway · Step 5 上线公告", "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"]
   },
   "rows": [
     {"b": "B", "d": "2026-12-01", "n": "Amazon Ergo", "p": "1.1T · A55B", "a": "W", "s": ["amazon-ergo-release", "amazon-ergo-card"], "note": "面向智能体和编程的 MoE 推理模型；同日提供 Bedrock 服务及开放权重，采用 Amazon Ergo Open-Weights License，含使用及部分商业服务限制。"},
+    {"b": "J", "d": "2026-11-30", "n": "Step 5", "p": "—", "a": "C", "s": ["step5-final-release", "step5-gateway-release"], "note": "正式版相对 Preview 有实质性后训练改进；11 月 30 日已通过 Vercel AI Gateway 对外可用，12 月 1 日厂商正式发布。正式版权重及参数规模尚未由厂商明确核实，不沿用 Preview 参数。"},
     {"b": "P", "d": "2026-11-24", "n": "Ling-3.2-air", "p": "124B · A5.5B", "a": "W", "s": ["ant-ling-3-2-air", "ant-air-date"], "note": "官方模型卡参数；采用对外发布公告日期，仓库登记可能提前。"},
     {"b": "Z", "d": "2026-11-23", "n": "GLM-5.4", "p": "约 750B", "a": "C", "s": ["zt", "z54", "glm54-official"], "note": "官方技术文档明确为 750B 规模，激活参数未披露；GLM Coding Plan 已可使用，通用模型 API 待安全评估，未确认开放权重。"},
     {"b": "P", "d": "2026-11-22", "n": "LingSante-3.1-flash", "p": "560B · A25B", "a": "W", "s": ["ant-lingsante-3-1-flash", "ant-blog"], "note": "医疗语言模型，采用官方公告日期。"},
