@@ -4,7 +4,7 @@ const response=await fetch('./data/models.json',{cache:'no-cache'});
 if(!response.ok)throw new Error('HTTP '+response.status);
 const data=await response.json();
 if(data.schemaVersion!==1||!Array.isArray(data.rows)||!data.brands||!data.sources)throw new Error('Invalid dataset');
-const {brands,sources}=data, rows=data.rows.slice().sort((a,b)=>b.d.localeCompare(a.d)).map((r,i)=>({...r,i})), $=id=>document.getElementById(id), all=Object.keys(brands), usa=all.filter(k=>brands[k].r==='US'), china=all.filter(k=>brands[k].r==='CN'), overseas=all.filter(k=>brands[k].r!=='CN'), core=new Set('OAGMXDQKZ'), regionName={US:'美国',CN:'中国',FR:'法国',CA:'加拿大'};
+const {brands,sources}=data, rows=data.rows.slice().sort((a,b)=>b.d.localeCompare(a.d)).map((r,i)=>({...r,i})), $=id=>document.getElementById(id), all=Object.keys(brands), usa=all.filter(k=>brands[k].r==='US'), china=all.filter(k=>brands[k].r==='CN'), overseas=all.filter(k=>brands[k].r!=='CN'), core=new Set('OAGMXDQKZI'), regionName={US:'美国',CN:'中国',FR:'法国',CA:'加拿大'};
 const el=(tag,cls,txt)=>{let e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};const active=new Set(all);let lastFocus;
 function makePresets(all,brands,core){
  return {all:new Set(all),core:new Set(all.filter(k=>core.has(k))),new:new Set(all.filter(k=>!core.has(k))),uscn:new Set(all.filter(k=>['US','CN'].includes(brands[k].r)))};
