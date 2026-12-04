@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,8 +26,11 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "qwen4-35b-release": ["Qwen · Qwen4 官方发布记录（2026-12-04）", "https://github.com/QwenLM/Qwen4/blob/main/README.md"],
+    "qwen4-35b-files": ["Qwen · Qwen4-35B-A3B 官方权重文件及许可证", "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main"],
+    "qwen4-hf-launch": ["Hugging Face · 与 Qwen 团队合作的 Qwen4 发布技术说明", "https://huggingface.co/blog/qwen4"],
     "qwen4-max-alibaba": ["Alibaba Group · Qwen4-Max 官方公告（2026-11-16）", "https://www.alibabagroup.com/en-US/document-2060139246777270272"],
-    "qwen4-35b-card": ["Qwen · Qwen4-35B-A3B 模型卡（待复核）", "https://huggingface.co/Qwen/Qwen4-35B-A3B"],
+    "qwen4-35b-card": ["Qwen · Qwen4-35B-A3B 官方模型卡", "https://huggingface.co/Qwen/Qwen4-35B-A3B"],
     "qwen4-35b-x": ["Qwen · 官方社交平台发布帖（待复核）", "https://x.com/Alibaba_Qwen/status/2128672205282435077"],
     "qwen4-35b-unsloth": ["Unsloth · Qwen4 发布及 GGUF / MLX 权重公告", "https://www.reddit.com/r/unsloth/comments/1ycc29q/qwen4_is_out_now/"],
     "glm54-mistral-api": ["Mistral · GLM-5.4 API 上线（2026-12-02）","https://mistral.ai/news/glm-5-4/"],
@@ -234,7 +237,7 @@
     "ernie55-weight-date": ["Baidu official Hugging Face release announcements", "https://huggingface.co/baidu"]
   },
   "rows": [
-    {"b": "Q", "d": "2026-12-04", "n": "Qwen4-35B-A3B", "p": "35B · A3B（标称）", "a": "W", "s": ["qwen4-35b-card", "qwen4-35b-x", "qwen4-35b-unsloth"], "note": "暂录：12 月 4 日 Unsloth 宣布已发布 GGUF 和 MLX 量化权重；官方发布帖与模型卡当前无法直接读取。35B/A3B 为型号标称规格，含 n-gram 等附加参数的实际总量、激活参数口径、许可证与首次公开时间待下一次复核。"},
+    {"b": "Q", "d": "2026-12-04", "n": "Qwen4-35B-A3B", "p": "约 57B · A3B", "a": "W", "s": ["qwen4-35b-card", "qwen4-35b-x", "qwen4-35b-unsloth", "qwen4-35b-release", "qwen4-35b-files", "qwen4-hf-launch"], "note": "12 月 4 日官方发布开放权重，Apache 2.0，原生上下文 1,048,576 tokens。官方模型卡语言模型参数为 35B 主干（3B 激活）+ 20B n-gram embedding + 2B MTP，合计约 57B；Hugging Face 权重页亦显示 57B。合作发布技术说明另给出约 3.8B 激活参数的统计口径，主显示沿用 Qwen 官方模型卡。"},
     {"b": "I", "d": "2026-12-03", "n": "MiniMax M4", "p": "2.74T · A66B", "a": "C", "s": ["minimax-m4-repo", "minimax-m4-api", "minimax-m4-available"], "note": "12 月 3 日已可通过 API 使用；原生多模态 MoE，1M 上下文，采用 MSA2 与 MFlashKV。官方计划开放权重，但截至 12 月 4 日仓库尚未提供权重，暂记未开放。"},
     {"b": "B", "d": "2026-12-01", "n": "Amazon Ergo", "p": "1.1T · A55B", "a": "W", "s": ["amazon-ergo-release", "amazon-ergo-card"], "note": "面向智能体和编程的 MoE 推理模型；同日提供 Bedrock 服务及开放权重，采用 Amazon Ergo Open-Weights License，含使用及部分商业服务限制。"},
     {"b": "J", "d": "2026-11-30", "n": "Step 5", "p": "—", "a": "C", "s": ["step5-final-release", "step5-gateway-release"], "note": "正式版相对 Preview 有实质性后训练改进；11 月 30 日已通过 Vercel AI Gateway 对外可用，12 月 1 日厂商正式发布。正式版权重及参数规模尚未由厂商明确核实，不沿用 Preview 参数。"},
