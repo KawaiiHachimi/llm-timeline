@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -220,9 +220,16 @@
     "hy4-preview-card": ["Tencent · Hy4-preview 模型卡", "https://huggingface.co/tencent/Hy4-preview"],
     "glm54-official": ["Z.ai · GLM-5.4 官方技术说明", "https://docs.z.ai/guides/llm/glm-5.4"],
     "step5-final-release": ["StepFun · Introducing Step 5", "https://www.stepfun.com/step-5/"],
-    "step5-gateway-release": ["Vercel AI Gateway · Step 5 上线公告", "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"]
+    "step5-gateway-release": ["Vercel AI Gateway · Step 5 上线公告", "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"],
+    "minimax-m4-repo": ["MiniMax M4 official repository and release status", "https://github.com/MiniMax-AI/MiniMax-M4"],
+    "minimax-m4-api": ["MiniMax official model list", "https://platform.minimax.io/docs/guides/models-intro"],
+    "minimax-m4-available": ["Vercel AI Gateway MiniMax M4 release date", "https://vercel-docs.vercel.sh/ai-gateway/models/minimax/minimax-m4"],
+    "ernie55-base-card": ["Baidu ERNIE-5.5-Flash-Base model card", "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base"],
+    "ernie55-preview-card": ["Baidu ERNIE-5.5-Flash-Preview model card", "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"],
+    "ernie55-weight-date": ["Baidu official Hugging Face release announcements", "https://huggingface.co/baidu"]
   },
   "rows": [
+    {"b": "I", "d": "2026-12-03", "n": "MiniMax M4", "p": "2.74T · A66B", "a": "C", "s": ["minimax-m4-repo", "minimax-m4-api", "minimax-m4-available"], "note": "12 月 3 日已可通过 API 使用；原生多模态 MoE，1M 上下文，采用 MSA2 与 MFlashKV。官方计划开放权重，但截至 12 月 4 日仓库尚未提供权重，暂记未开放。"},
     {"b": "B", "d": "2026-12-01", "n": "Amazon Ergo", "p": "1.1T · A55B", "a": "W", "s": ["amazon-ergo-release", "amazon-ergo-card"], "note": "面向智能体和编程的 MoE 推理模型；同日提供 Bedrock 服务及开放权重，采用 Amazon Ergo Open-Weights License，含使用及部分商业服务限制。"},
     {"b": "J", "d": "2026-11-30", "n": "Step 5", "p": "—", "a": "C", "s": ["step5-final-release", "step5-gateway-release"], "note": "正式版相对 Preview 有实质性后训练改进；11 月 30 日已通过 Vercel AI Gateway 对外可用，12 月 1 日厂商正式发布。正式版权重及参数规模尚未由厂商明确核实，不沿用 Preview 参数。"},
     {"b": "P", "d": "2026-11-24", "n": "Ling-3.2-air", "p": "124B · A5.5B", "a": "W", "s": ["ant-ling-3-2-air", "ant-air-date"], "note": "官方模型卡参数；采用对外发布公告日期，仓库登记可能提前。"},
@@ -238,12 +245,12 @@
     {"b": "U", "d": "2026-11-16", "n": "Hy4 flash", "p": "约 220B · A12B", "a": "W", "s": ["hy4-flash-release", "hy4-flash-card", "hy4-flash-history"], "note": "11 月 16 日 API 发布，随后公开权重；采用官方模型卡总参数口径（含 Engram），发布公告为 224B；主干 155.5B，文本激活 11.3B、视觉模块 0.43B。Tencent Hy License。"},
     {"b": "G", "d": "2026-11-12", "n": "Gemini 4 Hydrogen", "p": "—", "a": "C", "s": ["g", "gc"], "note": ""},
     {"b": "G", "d": "2026-11-11", "n": "Gemini Decision 1", "p": "—", "a": "C", "s": ["gt"], "note": ""},
-    {"b": "E", "d": "2026-11-11", "n": "ERNIE 5.5 Flash Preview", "p": "280B · A14B", "a": "C", "s": ["ern"], "note": ""},
+    {"b": "E", "d": "2026-11-11", "n": "ERNIE 5.5 Flash Preview", "p": "280B · A14B", "a": "W", "s": ["ern", "ernie55-preview-card", "ernie55-weight-date"], "note": "11 月 11 日首次公开 API，11 月 24 日发布开放权重（Apache 2.0）；官方模型卡标称 280B · A14B。"},
     {"b": "M", "d": "2026-11-09", "n": "Muse Ember", "p": "—", "a": "C", "s": ["m", "mt"], "note": ""},
     {"b": "A", "d": "2026-11-09", "n": "Claude Fable 5.2 / Mythos 5.2", "p": "—", "a": "C", "s": ["a", "af"], "note": "同一底层模型，Mythos受限开放"},
     {"b": "G", "d": "2026-11-05", "n": "Gemini Omni 1.2 Flash", "p": "—", "a": "C", "s": ["gc"], "note": "全模态生成"},
     {"b": "O", "d": "2026-11-05", "n": "GPT-6 Cyber", "p": "—", "a": "C", "s": ["o"], "note": "受限开放"},
-    {"b": "E", "d": "2026-11-05", "n": "ERNIE 5.5 Flash Base", "p": "—", "a": "W", "s": ["ern"], "note": "开放情况与参数以官方具体模型卡为准。"},
+    {"b": "E", "d": "2026-11-05", "n": "ERNIE 5.5 Flash Base", "p": "280B · A14B", "a": "W", "s": ["ern", "ernie55-base-card"], "note": "官方模型卡公布主干总参数 280B、每 token 激活 14B；预训练结束时的 Base 权重。"},
     {"b": "P", "d": "2026-11-05", "n": "Ling-3.2-flash", "p": "560B · A25B", "a": "C", "s": ["ant-log"], "note": "原生多模态 API 发布；尚未确认独立开放权重。"},
     {"b": "U", "d": "2026-11-04", "n": "Hy4", "p": "770B · A49B", "a": "W", "s": ["hy4-release", "hy4-card", "hy4-history"], "note": "11 月 4 日正式发布，11 月 20 日官方权重仓库已有公开提交；参数为语言主干，另有视觉模块及 3.3B DFly2。Tencent Hy License。"},
     {"b": "Y", "d": "2026-11-02", "n": "LongCat-2.5", "p": "1.6T · A48B", "a": "W", "s": ["lc-25", "lc-25-w"], "note": "官方公布标称参数；权重随后公开，MIT。"},
