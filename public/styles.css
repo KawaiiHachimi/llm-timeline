@@ -131,3 +131,11 @@ body{
   .filterbar .advanced>.search{flex:1 0 100%;min-width:100%;height:34px}
   .filterbar .advanced>select,.filterbar .advanced>.iconbutton{height:34px}
 }
+
+/* Keep the result count on the disclosure header, independent of panel width. */
+.filterbar{display:block}
+.filterbar>.filters{width:100%}
+.filterbar>.filters>summary{display:flex;width:100%;box-sizing:border-box}
+.filterbar>.filters>summary::after{order:1;flex-shrink:0}
+.filterbar>.filters>summary>.match{order:2;margin-left:auto;padding:0;flex-shrink:0;font-weight:400}
+.filterbar>.filters>.filterpanel{width:100%;box-sizing:border-box}
