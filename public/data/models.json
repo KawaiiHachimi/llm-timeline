@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,9 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "co-north-mini-code": ["Cohere · North Mini Code 官方发布", "https://docs.cohere.com/changelog/north-mini-code-1-0"],
+    "co-north-mini-code-card": ["Cohere Labs · North Mini Code 模型卡", "https://huggingface.co/CohereLabs/North-Mini-Code-1.0"],
+    "co-north-small-translate": ["Cohere · North Small Translate 官方发布", "https://docs.cohere.com/changelog/north-small-translate-1-0"],
     "qwen4-35b-release": ["Qwen · Qwen4 官方发布记录（2026-12-04）", "https://github.com/QwenLM/Qwen4/blob/main/README.md"],
     "qwen4-max-alibaba": ["Alibaba Group · Qwen4-Max 官方公告（2026-11-16）", "https://www.alibabagroup.com/en-US/document-2060139246777270272"],
     "qwen4-35b-card": ["Qwen · Qwen4-35B-A3B 官方模型卡", "https://huggingface.co/Qwen/Qwen4-35B-A3B"],
@@ -291,6 +294,7 @@
     {"b": "Z", "d": "2026-09-18", "n": "GLM-5.3-FlashX", "p": "—", "a": "C", "s": ["zr"], "note": ""},
     {"b": "K", "d": "2026-09-11", "n": "Kimi K2.8 Preview", "p": "—", "a": "C", "s": ["kt"], "note": ""},
     {"b": "D", "d": "2026-09-10", "n": "DeepSeek-V4.1-Flash", "p": "552B · A8B/16B", "a": "W", "s": ["d", "df"], "note": "主干552B，另有196B Engram条件记忆；预填充8B、解码16B"},
+    {"b": "H", "d": "2026-09-09", "n": "North Small Translate", "p": "218B · A25B", "a": "W", "s": ["co-north-small-translate"], "note": "50 多种语言的文本翻译模型；16K 上下文；CC BY-NC 4.0。9 月 9 日 API 更新日志确认可用，9 月 10 日发布博客。"},
     {"b": "P", "d": "2026-09-04", "n": "Ling-3.0-flash-VL", "p": "124B · A5.5B", "a": "W", "s": ["ant-ling-3-0-flash-vl", "ant-log", "ant-blog"], "note": "API 9 月 4 日上线，9 月 9 日宣布开放权重。"},
     {"b": "O", "d": "2026-09-03", "n": "GPT-6 Astra", "p": "—", "a": "C", "s": ["o"], "note": ""},
     {"b": "M", "d": "2026-09-02", "n": "Muse Spark 1.3", "p": "—", "a": "C", "s": ["m", "mt"], "note": ""},
@@ -333,6 +337,7 @@
     {"b": "Z", "d": "2026-06-16", "n": "GLM-5.2", "p": "744B级 · A40B", "a": "W", "s": ["z", "zh"], "note": "采用 744B 级主干口径。"},
     {"b": "K", "d": "2026-06-12", "n": "Kimi K2.7 Code", "p": "1T", "a": "W", "s": ["kh", "kt"], "note": ""},
     {"b": "A", "d": "2026-06-09", "n": "Claude Fable 5 / Mythos 5", "p": "—", "a": "C", "s": ["a"], "note": ""},
+    {"b": "H", "d": "2026-06-09", "n": "North Mini Code", "p": "30B · A3B", "a": "W", "s": ["co-north-mini-code", "co-north-mini-code-card"], "note": "面向智能体编程；256K 上下文，Apache 2.0。"},
     {"b": "N", "d": "2026-06-04", "n": "Nemotron 3 Ultra", "p": "550B · A55B", "a": "W", "s": ["nv", "nvh"], "note": ""},
     {"b": "G", "d": "2026-06-03", "n": "Gemma 4 Unified", "p": "12B", "a": "W", "s": ["gem"], "note": ""},
     {"b": "I", "d": "2026-06-01", "n": "MiniMax-M3", "p": "428B · A23B", "a": "W", "s": ["mini", "minih", "mini3"], "note": ""},
