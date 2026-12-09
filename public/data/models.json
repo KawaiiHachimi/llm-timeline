@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,9 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "hy-mt3-card": ["Tencent · Hy-MT3 官方模型卡及发布记录", "https://huggingface.co/tencent/Hy-MT3-30B-A3B"],
+    "wemm-video-release": ["Tencent · WeMM-Video 官方项目及模型规格", "https://github.com/Tencent/WeMM-Video"],
+    "wemm-video-weights": ["Tencent · WeMM-Video 首次权重发布记录", "https://huggingface.co/tencent/WeMM-Video-35BA3B/commits/main"],
     "ms-sico-gui": ["Microsoft · Sico-GUI 系列官方模型卡", "https://huggingface.co/microsoft/Sico-GUI-9B"],
     "ms-aion-release": ["Microsoft · Aion 1.0 Instruct 发布与部署时间线", "https://devblogs.microsoft.com/foundry-on-windows/aion-instruct-local-ai-windows-gpu/"],
     "ms-aion-card": ["Microsoft · Aion 1.0 Instruct 官方模型卡", "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"],
@@ -243,9 +246,11 @@
     {"b": "B", "d": "2026-12-01", "n": "Amazon Ergo", "p": "1.1T · A55B", "a": "W", "s": ["amazon-ergo-release", "amazon-ergo-card"], "note": "面向智能体和编程的 MoE 推理模型；同日提供 Bedrock 服务及开放权重，采用 Amazon Ergo Open-Weights License，含使用及部分商业服务限制。"},
     {"b": "J", "d": "2026-11-30", "n": "Step 5", "p": "—", "a": "C", "s": ["step5-final-release", "step5-gateway-release"], "note": "正式版相对 Preview 有实质性后训练改进；11 月 30 日已通过 Vercel AI Gateway 对外可用，12 月 1 日厂商正式发布。正式版权重及参数规模尚未由厂商明确核实，不沿用 Preview 参数。"},
     {"b": "P", "d": "2026-11-24", "n": "Ling-3.2-air", "p": "124B · A5.5B", "a": "W", "s": ["ant-ling-3-2-air", "ant-air-date"], "note": "官方模型卡参数；采用对外发布公告日期，仓库登记可能提前。"},
+    {"b": "U", "d": "2026-11-24", "n": "Hy-MT3", "p": "1.8B / 7B / 30B · A3B", "a": "W", "s": ["hy-mt3-card"], "note": "第三代多语言翻译模型，支持 102 种语言；三种尺寸同日开放权重，Apache 2.0。"},
     {"b": "Z", "d": "2026-11-23", "n": "GLM-5.4", "p": "750B", "a": "C", "s":["zt","z54","glm54-official","glm54-mistral-api"], "note": "11 月 23 日 GLM Coding Plan 已可使用，12 月 2 日通用 API 已开放。激活参数未披露。"},
     {"b": "P", "d": "2026-11-22", "n": "LingSante-3.1-flash", "p": "560B · A25B", "a": "W", "s": ["ant-lingsante-3-1-flash", "ant-blog"], "note": "医疗语言模型，采用官方公告日期。"},
     {"b": "P", "d": "2026-11-22", "n": "LingSante-3.1-air-VL", "p": "124B · A5.5B", "a": "W", "s": ["ant-lingsante-3-1-air-vl", "ant-blog"], "note": "医疗多模态模型，采用官方公告日期。"},
+    {"b": "U", "d": "2026-11-20", "n": "WeMM-Video", "p": "2B / 4B / 9B / 35B · A3B", "a": "W", "s": ["wemm-video-release", "wemm-video-weights"], "note": "腾讯微信视觉团队全模态理解与推理模型，支持文本、图像、音频及视频输入，输出文本；11 月 20 日公开 BF16 权重，Apache 2.0。"},
     {"b": "G", "d": "2026-11-18", "n": "Gemini 4 Neon", "p": "—", "a": "C", "s": ["g", "gc"], "note": ""},
     {"b": "O", "d": "2026-11-17", "n": "GPT-6.2 Sol", "p": "—", "a": "C", "s": ["o", "os"], "note": ""},
     {"b": "O", "d": "2026-11-17", "n": "GPT-6.2 Astra", "p": "—", "a": "C", "s": ["o", "os"], "note": ""},
