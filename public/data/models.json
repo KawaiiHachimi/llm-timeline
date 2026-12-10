@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,7 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "ant-ling-3-2-flash": ["InclusionAI · Ling-3.2-flash 官方模型卡", "https://huggingface.co/inclusionAI/Ling-3.2-flash"],
     "hy-mt3-card": ["Tencent · Hy-MT3 官方模型卡及发布记录", "https://huggingface.co/tencent/Hy-MT3-30B-A3B"],
     "wemm-video-release": ["Tencent · WeMM-Video 官方项目及模型规格", "https://github.com/Tencent/WeMM-Video"],
     "wemm-video-weights": ["Tencent · WeMM-Video 首次权重发布记录", "https://huggingface.co/tencent/WeMM-Video-35BA3B/commits/main"],
@@ -266,7 +267,7 @@
     {"b": "G", "d": "2026-11-05", "n": "Gemini Omni 1.2 Flash", "p": "—", "a": "C", "s": ["gc"], "note": "全模态生成"},
     {"b": "O", "d": "2026-11-05", "n": "GPT-6 Cyber", "p": "—", "a": "C", "s": ["o"], "note": "受限开放"},
     {"b": "E", "d": "2026-11-05", "n": "ERNIE 5.5 Flash Base", "p": "280B · A14B", "a": "W", "s": ["ern", "ernie55-base-card"], "note": "官方模型卡公布主干总参数 280B、每 token 激活 14B；预训练结束时的 Base 权重。"},
-    {"b": "P", "d": "2026-11-05", "n": "Ling-3.2-flash", "p": "560B · A25B", "a": "C", "s": ["ant-log"], "note": "原生多模态 API 发布；尚未确认独立开放权重。"},
+    {"b": "P", "d": "2026-11-05", "n": "Ling-3.2-flash", "p": "560B · A25B", "a": "W", "s": ["ant-log", "ant-ling-3-2-flash"], "note": "11 月 5 日 API 首发，随后开放权重（MIT）；原生多模态 MoE，支持文本、图像及视频输入，1M 上下文。"},
     {"b": "U", "d": "2026-11-04", "n": "Hy4", "p": "770B · A49B", "a": "W", "s": ["hy4-release", "hy4-card", "hy4-history"], "note": "11 月 4 日正式发布，11 月 20 日官方权重仓库已有公开提交；参数为语言主干，另有视觉模块及 3.3B DFly2。Tencent Hy License。"},
     {"b": "Y", "d": "2026-11-02", "n": "LongCat-2.5", "p": "1.6T · A48B", "a": "W", "s": ["lc-25", "lc-25-w"], "note": "官方公布标称参数；权重随后公开，MIT。"},
     {"b": "O", "d": "2026-10-30", "n": "GPT-6 Rosalind", "p": "—", "a": "C", "s": ["o"], "note": "受限科研访问"},
