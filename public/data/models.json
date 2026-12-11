@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,10 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "lc-vgr-card": ["LongCat · VGR-Searcher-9B 官方模型卡", "https://huggingface.co/meituan-longcat/VGR-Searcher-9B"],
+    "lc-vgr-release": ["LongCat · VGR-Searcher-9B 权重发布记录", "https://huggingface.co/meituan-longcat/VGR-Searcher-9B/commits/main"],
+    "muse-ember11-dev": ["Meta · Muse Ember 1.1 开发者发布公告（2026-12-07）", "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"],
+    "muse-ember11-research": ["Meta · Muse Ember 1.1 技术公告", "https://research.meta.ai/blog/muse-ember-1-1"],
     "ant-ling-3-2-flash": ["InclusionAI · Ling-3.2-flash 官方模型卡", "https://huggingface.co/inclusionAI/Ling-3.2-flash"],
     "hy-mt3-card": ["Tencent · Hy-MT3 官方模型卡及发布记录", "https://huggingface.co/tencent/Hy-MT3-30B-A3B"],
     "wemm-video-release": ["Tencent · WeMM-Video 官方项目及模型规格", "https://github.com/Tencent/WeMM-Video"],
@@ -241,6 +245,8 @@
     "ernie55-weight-date": ["Baidu official Hugging Face release announcements", "https://huggingface.co/baidu"]
   },
   "rows": [
+    {"b": "Y", "d": "2026-12-08", "n": "VGR-Searcher-9B", "p": "9B", "a": "W", "s": ["lc-vgr-card", "lc-vgr-release"], "note": "基于 Qwen3.5-9B 的多模态搜索与视觉推理智能体，经监督微调和强化学习；12 月 8 日公开权重，Apache 2.0。"},
+    {"b": "M", "d": "2026-12-07", "n": "Muse Ember 1.1", "p": "—", "a": "C", "s": ["muse-ember11-dev", "muse-ember11-research"], "note": "开发者公告确认 12 月 7 日 Muse Code 与 Meta Model API 可用；改进智能体、编程及多模态理解能力，采用更高效架构，1M 上下文。"},
     {"b": "Q", "d": "2026-12-04", "n": "Qwen4-35B-A3B", "p": "35B · A3B", "a": "W", "s": ["qwen4-35b-card", "qwen4-35b-release"], "note": "Apache 2.0；原生 1M 上下文。"},
     {"b": "S", "d": "2026-12-04", "n": "Sico-GUI", "p": "0.8B / 2B / 4B / 9B", "a": "W", "s": ["ms-sico-gui"], "note": "基于 Qwen3.5 进行多轮后训练的 Android 多模态 GUI 智能体；支持截图与文本输入、结构化动作输出，256K 上下文；MIT。"},
     {"b": "I", "d": "2026-12-03", "n": "MiniMax M4", "p": "2.74T · A66B", "a": "C", "s": ["minimax-m4-repo", "minimax-m4-api", "minimax-m4-available"], "note": "12 月 3 日已可通过 API 使用；原生多模态 MoE，1M 上下文，采用 MSA2 与 MFlashKV。官方计划开放权重，但截至 12 月 4 日仓库尚未提供权重，暂记未开放。"},
