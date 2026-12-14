@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,7 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "deepseek-v4-flash-vision-exp-card": ["DeepSeek · V4-Flash-Vision-Exp 官方模型卡", "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"],
     "deepseek-v41-flash-1214": ["DeepSeek · V4.1-Flash-1214 官方模型卡", "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"],
     "medgemma2-release": ["Google · MedGemma 2 官方发布公告", "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"],
     "medgemma2-card": ["Google · MedGemma 2 官方模型卡", "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"],
@@ -265,7 +266,7 @@
     {"b": "M", "d": "2026-12-07", "n": "Muse Ember 1.1", "p": "—", "a": "C", "s": ["muse-ember11-dev", "muse-ember11-research"], "note": "开发者公告确认 12 月 7 日 Muse Code 与 Meta Model API 可用；改进智能体、编程及多模态理解能力，采用更高效架构，1M 上下文。"},
     {"b": "Q", "d": "2026-12-04", "n": "Qwen4-35B-A3B", "p": "35B · A3B", "a": "W", "s": ["qwen4-35b-card", "qwen4-35b-release"], "note": "Apache 2.0；原生 1M 上下文。"},
     {"b": "S", "d": "2026-12-04", "n": "Sico-GUI", "p": "0.8B / 2B / 4B / 9B", "a": "W", "s": ["ms-sico-gui"], "note": "基于 Qwen3.5 进行多轮后训练的 Android 多模态 GUI 智能体；支持截图与文本输入、结构化动作输出，256K 上下文；MIT。"},
-    {"b": "I", "d": "2026-12-03", "n": "MiniMax M4", "p": "2.74T · A66B", "a": "C", "s": ["minimax-m4-repo", "minimax-m4-api", "minimax-m4-available"], "note": "12 月 3 日已可通过 API 使用；原生多模态 MoE，1M 上下文，采用 MSA2 与 MFlashKV。官方计划开放权重，但截至 12 月 4 日仓库尚未提供权重，暂记未开放。"},
+    {"b": "I", "d": "2026-12-03", "n": "MiniMax M4", "p": "2.74T · A66B", "a": "C", "s": ["minimax-m4-repo", "minimax-m4-api", "minimax-m4-available"], "note": "12 月 3 日已可通过 API 使用；原生多模态 MoE，1M 上下文，采用 MSA2 与 MFlashKV。官方计划开放权重。"},
     {"b": "G", "d": "2026-12-03", "n": "MedGemma 2", "p": "E4B / 26B · A4B", "a": "W", "s": ["medgemma2-release", "medgemma2-card"], "note": "基于 Gemma 4 的医疗多模态语言模型；两个尺寸同日开放权重，支持医疗推理、文本生成及工具调用。E 为有效参数量；采用 HAI-DEF 使用条款。"},
     {"b": "B", "d": "2026-12-01", "n": "Amazon Ergo", "p": "1.1T · A55B", "a": "W", "s": ["amazon-ergo-release", "amazon-ergo-card"], "note": "面向智能体和编程的 MoE 推理模型；同日提供 Bedrock 服务及开放权重，采用 Amazon Ergo Open-Weights License，含使用及部分商业服务限制。"},
     {"b": "J", "d": "2026-11-30", "n": "Step 5", "p": "—", "a": "C", "s": ["step5-final-release", "step5-gateway-release"], "note": "正式版相对 Preview 有实质性后训练改进；11 月 30 日已通过 Vercel AI Gateway 对外可用，12 月 1 日厂商正式发布。正式版权重及参数规模尚未由厂商明确核实，不沿用 Preview 参数。"},
@@ -340,7 +341,7 @@
     {"b": "G", "d": "2026-08-27", "n": "Gemini Omni Flash", "p": "—", "a": "C", "s": ["gc"], "note": "全模态生成"},
     {"b": "Z", "d": "2026-08-26", "n": "GLM-5.3-Flash", "p": "320B · A18B", "a": "W", "s": ["z", "zh"], "note": ""},
     {"b": "Q", "d": "2026-08-24", "n": "Qwen3.8-Flash-Next", "p": "180B级", "a": "W", "s": ["qhist", "qh"], "note": ""},
-    {"b": "D", "d": "2026-08-21", "n": "DeepSeek-V4-Flash-Vision-Exp", "p": "—", "a": "C", "s": ["d"], "note": "实验API版本"},
+    {"b": "D", "d": "2026-08-21", "n": "DeepSeek-V4-Flash-Vision-Exp", "p": "—", "a": "W", "s": ["d", "deepseek-v4-flash-vision-exp-card"], "note": "8 月 21 日首次通过 API 提供；基于 V4-Flash 增加视觉模块并继续训练，官方已公开 MIT 权重。旧 API 名称随后迁移至 V4.1 Flash。"},
     {"b": "Q", "d": "2026-08-14", "n": "Qwen3.8-27B", "p": "27B", "a": "W", "s": ["q8"], "note": ""},
     {"b": "Z", "d": "2026-08-14", "n": "GLM-5.3", "p": "744B级 · A40B", "a": "W", "s": ["z", "zh", "zt"], "note": "首次上线记录 08-14，官方更新日志 08-18。"},
     {"b": "D", "d": "2026-08-13", "n": "DeepSeek-V4-Pro-0813", "p": "1.6T · A49B", "a": "W", "s": ["d", "df"], "note": ""},
