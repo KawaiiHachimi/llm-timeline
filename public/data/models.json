@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,7 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "deepseek-v41-flash-1214": ["DeepSeek · V4.1-Flash-1214 官方模型卡", "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"],
     "medgemma2-release": ["Google · MedGemma 2 官方发布公告", "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"],
     "medgemma2-card": ["Google · MedGemma 2 官方模型卡", "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"],
     "lc-vgr-card": ["LongCat · VGR-Searcher-9B 官方模型卡", "https://huggingface.co/meituan-longcat/VGR-Searcher-9B"],
@@ -258,6 +259,7 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
+    {"b": "D", "d": "2026-12-14", "n": "DeepSeek-V4.1-Flash-1214", "p": "552B · A8B/16B", "a": "W", "s": ["deepseek-v41-flash-1214", "d", "df"], "note": "同日 Web、App、API 上线并开放权重；沿用 V4.1 主干标称参数，预填充 8B、解码 16B；强化长程智能体、并行工具调用及计算机操作能力；1M 上下文，MIT。"},
     {"b": "O", "d": "2026-12-11", "n": "GPT-6.3 Astra", "p": "—", "a": "C", "s": ["o63-astra", "o63-api"], "note": "同日 API 上线；增强编程与专业任务能力，原生音频及视频理解，1M 上下文，支持持久推理。"},
     {"b": "Y", "d": "2026-12-08", "n": "VGR-Searcher-9B", "p": "9B", "a": "W", "s": ["lc-vgr-card", "lc-vgr-release"], "note": "基于 Qwen3.5-9B 的多模态搜索与视觉推理智能体，经监督微调和强化学习；12 月 8 日公开权重，Apache 2.0。"},
     {"b": "M", "d": "2026-12-07", "n": "Muse Ember 1.1", "p": "—", "a": "C", "s": ["muse-ember11-dev", "muse-ember11-research"], "note": "开发者公告确认 12 月 7 日 Muse Code 与 Meta Model API 可用；改进智能体、编程及多模态理解能力，采用更高效架构，1M 上下文。"},
