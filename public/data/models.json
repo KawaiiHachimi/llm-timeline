@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,10 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "nv35-decision-card": ["NVIDIA · Nemotron 3.5 Decision 官方 BF16 模型卡", "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"],
+    "nv35-decision-release": ["NVIDIA · Nemotron 3.5 Decision 发布公告", "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"],
+    "tencent-youtu-vl2-card": ["腾讯 · Youtu-VL2.0-32B-A4B-Base 官方模型卡", "https://huggingface.co/tencent/Youtu-VL-A4B-Base"],
+    "tencent-youtu-vl2-release": ["腾讯 · Youtu-VL2.0 权重发布记录", "https://huggingface.co/tencent/Youtu-VL-A4B-Base/commits/main"],
     "deepseek-v4-flash-vision-exp-card": ["DeepSeek · V4-Flash-Vision-Exp 官方模型卡", "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"],
     "deepseek-v41-flash-1214": ["DeepSeek · V4.1-Flash-1214 官方模型卡", "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"],
     "medgemma2-release": ["Google · MedGemma 2 官方发布公告", "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"],
@@ -260,6 +264,8 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
+    {"b": "N", "d": "2026-12-15", "n": "NVIDIA Nemotron 3.5 Decision", "p": "8.49B", "a": "W", "s": ["nv35-decision-card", "nv35-decision-release"], "note": "官方定位为 8B 专用决策模型，模型卡标称总参数 8.49B；基于 Ministral 3 稠密 Transformer，128K 输入，输出结构化决策、概率和评分；BF16 与 NVFP4 同日发布，OpenMDW 1.1。非通用文本生成模型。"},
+    {"b": "U", "d": "2026-12-15", "n": "Youtu-VL2.0-32B-A4B-Base", "p": "32B · A4B", "a": "W", "s": ["tencent-youtu-vl2-card", "tencent-youtu-vl2-release"], "note": "腾讯优图原生多模态 MoE 基座模型，256K 上下文，支持文本与视觉输入、文本续写；采用官方标称参数。12 月 15 日首次提交公开权重，Youtu-VL 许可证。"},
     {"b": "D", "d": "2026-12-14", "n": "DeepSeek-V4.1-Flash-1214", "p": "552B · A8B/16B", "a": "W", "s": ["deepseek-v41-flash-1214", "d", "df"], "note": "同日 Web、App、API 上线并开放权重；沿用 V4.1 主干标称参数，预填充 8B、解码 16B；强化长程智能体、并行工具调用及计算机操作能力；1M 上下文，MIT。"},
     {"b": "O", "d": "2026-12-11", "n": "GPT-6.3 Astra", "p": "—", "a": "C", "s": ["o63-astra", "o63-api"], "note": "同日 API 上线；增强编程与专业任务能力，原生音频及视频理解，1M 上下文，支持持久推理。"},
     {"b": "Y", "d": "2026-12-08", "n": "VGR-Searcher-9B", "p": "9B", "a": "W", "s": ["lc-vgr-card", "lc-vgr-release"], "note": "基于 Qwen3.5-9B 的多模态搜索与视觉推理智能体，经监督微调和强化学习；12 月 8 日公开权重，Apache 2.0。"},
