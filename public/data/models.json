@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,11 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "g-gemini-live-dec16": ["Google · Gemini Live 发布公告", "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"],
+    "g-gemini-live-duplex-card": ["Google DeepMind · Gemini Live Duplex 1 模型卡", "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"],
+    "g-gemini-decision-2": ["Google · Gemini Decision 2 发布公告", "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"],
+    "t-seed-coze-22": ["火山引擎 · Doubao-Seed-2.2-turbo 与 Coze-2.2-turbo 模型文档", "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=en"],
+    "t-coze-22-trae": ["TRAE · Coze-2.2-Turbo 公开体验公告", "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial?lang=zh"],
     "nv35-decision-card": ["NVIDIA · Nemotron 3.5 Decision 官方 BF16 模型卡", "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"],
     "nv35-decision-release": ["NVIDIA · Nemotron 3.5 Decision 发布公告", "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"],
     "tencent-youtu-vl2-card": ["腾讯 · Youtu-VL2.0-32B-A4B-Base 官方模型卡", "https://huggingface.co/tencent/Youtu-VL-A4B-Base"],
@@ -264,6 +269,8 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
+    {"b": "G", "d": "2026-12-16", "n": "Gemini Live 1 / Gemini Live Duplex 1", "p": "—", "a": "C", "s": ["g-gemini-live-dec16", "g-gemini-live-duplex-card"], "note": "同日开放 AI Studio 和 Live Interactions API；支持实时音频、视频和文本。Live 1 面向多语言实时对话，Duplex 1 可同时听、看、说。"},
+    {"b": "G", "d": "2026-12-15", "n": "Gemini Decision 2", "p": "—", "a": "C", "s": ["g-gemini-decision-2"], "note": "开放 Gemini Decisions API；支持文本、图像、音视频与 PDF，对预设选项一次输出概率，不生成通用文本。"},
     {"b": "N", "d": "2026-12-15", "n": "NVIDIA Nemotron 3.5 Decision", "p": "8.49B", "a": "W", "s": ["nv35-decision-card", "nv35-decision-release"], "note": "官方定位为 8B 专用决策模型，模型卡标称总参数 8.49B；基于 Ministral 3 稠密 Transformer，128K 输入，输出结构化决策、概率和评分；BF16 与 NVFP4 同日发布，OpenMDW 1.1。非通用文本生成模型。"},
     {"b": "U", "d": "2026-12-15", "n": "Youtu-VL2.0-32B-A4B-Base", "p": "32B · A4B", "a": "W", "s": ["tencent-youtu-vl2-card", "tencent-youtu-vl2-release"], "note": "腾讯优图原生多模态 MoE 基座模型，256K 上下文，支持文本与视觉输入、文本续写；采用官方标称参数。12 月 15 日首次提交公开权重，Youtu-VL 许可证。"},
     {"b": "D", "d": "2026-12-14", "n": "DeepSeek-V4.1-Flash-1214", "p": "552B · A8B/16B", "a": "W", "s": ["deepseek-v41-flash-1214", "d", "df"], "note": "同日 Web、App、API 上线并开放权重；沿用 V4.1 主干标称参数，预填充 8B、解码 16B；强化长程智能体、并行工具调用及计算机操作能力；1M 上下文，MIT。"},
@@ -272,9 +279,11 @@
     {"b": "M", "d": "2026-12-07", "n": "Muse Ember 1.1", "p": "—", "a": "C", "s": ["muse-ember11-dev", "muse-ember11-research"], "note": "开发者公告确认 12 月 7 日 Muse Code 与 Meta Model API 可用；改进智能体、编程及多模态理解能力，采用更高效架构，1M 上下文。"},
     {"b": "Q", "d": "2026-12-04", "n": "Qwen4-35B-A3B", "p": "35B · A3B", "a": "W", "s": ["qwen4-35b-card", "qwen4-35b-release"], "note": "Apache 2.0；原生 1M 上下文。"},
     {"b": "S", "d": "2026-12-04", "n": "Sico-GUI", "p": "0.8B / 2B / 4B / 9B", "a": "W", "s": ["ms-sico-gui"], "note": "基于 Qwen3.5 进行多轮后训练的 Android 多模态 GUI 智能体；支持截图与文本输入、结构化动作输出，256K 上下文；MIT。"},
+    {"b": "T", "d": "2026-12-03", "n": "Coze-2.2-Turbo", "p": "—", "a": "C", "s": ["t-coze-22-trae", "t-seed-coze-22"], "note": "12 月 3 日在 TRAE 以 Kuka-T 向用户开放，随后在火山方舟以正式名称上架；面向编程和智能体任务。"},
     {"b": "I", "d": "2026-12-03", "n": "MiniMax M4", "p": "2.74T · A66B", "a": "C", "s": ["minimax-m4-repo", "minimax-m4-api", "minimax-m4-available"], "note": "12 月 3 日已可通过 API 使用；原生多模态 MoE，1M 上下文，采用 MSA2 与 MFlashKV。官方计划开放权重。"},
     {"b": "G", "d": "2026-12-03", "n": "MedGemma 2", "p": "E4B / 26B · A4B", "a": "W", "s": ["medgemma2-release", "medgemma2-card"], "note": "基于 Gemma 4 的医疗多模态语言模型；两个尺寸同日开放权重，支持医疗推理、文本生成及工具调用。E 为有效参数量；采用 HAI-DEF 使用条款。"},
     {"b": "B", "d": "2026-12-01", "n": "Amazon Ergo", "p": "1.1T · A55B", "a": "W", "s": ["amazon-ergo-release", "amazon-ergo-card"], "note": "面向智能体和编程的 MoE 推理模型；同日提供 Bedrock 服务及开放权重，采用 Amazon Ergo Open-Weights License，含使用及部分商业服务限制。"},
+    {"b": "T", "d": "2026-12", "n": "Doubao-Seed-2.2-turbo", "p": "—", "a": "C", "s": ["t-seed-coze-22"], "note": "火山方舟发布的深度思考模型，面向办公、知识工作和多模态智能体任务。"},
     {"b": "J", "d": "2026-11-30", "n": "Step 5", "p": "—", "a": "C", "s": ["step5-final-release", "step5-gateway-release"], "note": "正式版相对 Preview 有实质性后训练改进；11 月 30 日已通过 Vercel AI Gateway 对外可用，12 月 1 日厂商正式发布。正式版权重及参数规模尚未由厂商明确核实，不沿用 Preview 参数。"},
     {"b": "P", "d": "2026-11-24", "n": "Ling-3.2-air", "p": "124B · A5.5B", "a": "W", "s": ["ant-ling-3-2-air", "ant-air-date"], "note": "官方模型卡参数；采用对外发布公告日期，仓库登记可能提前。"},
     {"b": "U", "d": "2026-11-24", "n": "Hy-MT3", "p": "1.8B / 7B / 30B · A3B", "a": "W", "s": ["hy-mt3-card"], "note": "第三代多语言翻译模型，支持 102 种语言；三种尺寸同日开放权重，Apache 2.0。"},
