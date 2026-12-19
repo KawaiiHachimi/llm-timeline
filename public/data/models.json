@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,20 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "o-gpt-live12-release": ["OpenAI · Introducing GPT-Live-1.2", "https://openai.com/index/introducing-gpt-live-1-2/"],
+    "o-gpt-live12-card": ["OpenAI · GPT-Live-1.2 system card", "https://deploymentsafety.openai.com/gpt-live-1-2"],
+    "g-helium-api": ["Google · Gemini API release notes", "https://aistudio.google.com/docs/changelog#12-18-2026"],
+    "g-helium-card": ["Google DeepMind · Gemini Helium model card", "https://deepmind.google/models/model-cards/gemini-helium/"],
+    "meta-glimmer15-release": ["Meta · Muse Glimmer 1.5 announcement", "https://research.meta.ai/blog/muse-glimmer-1-5"],
+    "meta-glimmer15-card": ["Meta · Muse-Glimmer-1.5-30B model card", "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"],
+    "nv-cascade3-card": ["NVIDIA · Nemotron-Labs Cascade-3 model card", "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"],
+    "nv-cascade3-release": ["NVIDIA · Cascade-3 首次公开权重提交", "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/commit/6598d93a669a652e2bf48e651adb8e2e45bd227c"],
+    "lc26flash-log": ["LongCat · API 开放平台更新日志", "https://longcat.ai/platform/docs/zh/change-log"],
+    "lc26flash-api": ["LongCat · API 开放平台快速开始", "https://longcat.ai/platform/docs/zh/"],
+    "nv-kumo-tlp-doc": ["NVIDIA · Tabular Language Predictor specifications", "https://docs.nvidia.com/sdgm/structured-data-models/models/tlp"],
+    "nv-kumo-tlp-release": ["NVIDIA · Kumo-Labs TLP 技术公告", "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"],
+    "nv-kumo-tlp-history": ["NVIDIA · Kumo-Labs TLP 权重提交历史", "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor/commits/main"],
+    "g-datagemma-research": ["Google Research · DataGemma RIG / RAG", "https://research.google/blog/grounding-ai-in-reality-with-a-little-help-from-data-commons/"],
     "mistral-5-nano-card": ["Mistral · Mistral 5 Nano Preview 官方模型卡", "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"],
     "mistral-5-flash-card": ["Mistral · Mistral 5 Flash Preview 官方模型卡", "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"],
     "co-parse-51-release": ["Cohere · Parse 5.1 官方发布日志", "https://docs.cohere.com/changelog/parse-v5-1"],
@@ -275,6 +289,11 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
+    {"b": "O", "d": "2026-12-18", "n": "GPT-Live-1.2", "p": "—", "a": "C", "s": ["o-gpt-live12-release", "o-gpt-live12-card"], "note": "同日 ChatGPT 与 API 上线；具备原生全双工视频和音频理解，可在实时语音交互中同时观察视频、倾听和回应，并委派复杂任务；仅支持音频的 Quip 不单列。"},
+    {"b": "G", "d": "2026-12-18", "n": "Gemini Helium", "p": "—", "a": "C", "s": ["g-helium-api", "g-helium-card"], "note": "同日 Gemini API 免费及付费层 GA；由 Gemini 4 Hydrogen 改进，支持文本、图像、音频和视频输入，1M 上下文，五档思考强度，强化高吞吐编程和智能体任务。"},
+    {"b": "M", "d": "2026-12-18", "n": "Muse Glimmer 1.5", "p": "30B", "a": "W", "s": ["meta-glimmer15-release", "meta-glimmer15-card"], "note": "同日开放 BF16 权重（Apache 2.0）；稠密多模态模型，支持文本、图像及视频输入，文本输出，1M+ 上下文，强化本地智能体及编程。采用发布公告标称 30B，模型卡列出含视觉编码器 29.6B；量化版本和 drafter 不另列。"},
+    {"b": "N", "d": "2026-12-18", "n": "Nemotron-Labs Cascade-3-30B-A3B", "p": "30B · A3B", "a": "W", "s": ["nv-cascade3-card", "nv-cascade3-release"], "note": "基于 Nemotron 3 Nano 30B-A3B Base 后训练，采用 Cascade RL 与多领域 on-policy 蒸馏，强化智能体编程、通用工具调用与推理；1M 上下文，OpenMDW 1.1。同日首次公开权重。"},
+    {"b": "Y", "d": "2026-12-18", "n": "LongCat-2.6-Flash-Preview", "p": "—", "a": "C", "s": ["lc26flash-log", "lc26flash-api"], "note": "同日美团 LongCat API 上线，面向低时延智能体和编程任务；支持 OpenAI 与 Anthropic 兼容接口，1M 上下文、256K 最大输出。仅 API 可用，参数未披露。"},
     {"b": "F", "d": "2026-12-17", "n": "Mistral 5 Nano Preview / Mistral 5 Flash Preview", "p": "95B · A7B / 422B · A24B", "a": "W", "s": ["mistral-5-nano-card", "mistral-5-flash-card"], "note": "NemoChonk 系列；与 NVIDIA 联合预训练，支持文本、图像输入和文本输出，1M 上下文；同日公开预览 API 与权重，采用 Mistral 5 Ecosystem Open-Weight License。展示发布公告标称参数，模型卡分别列出 95.2B · A6.7B、422.1B · A24.1B。"},
     {"b": "G", "d": "2026-12-16", "n": "Gemini Live 1 / Gemini Live Duplex 1", "p": "—", "a": "C", "s": ["g-gemini-live-dec16", "g-gemini-live-duplex-card"], "note": "同日开放 AI Studio 和 Live Interactions API；支持实时音频、视频和文本。Live 1 面向多语言实时对话，Duplex 1 可同时听、看、说。"},
     {"b": "H", "d": "2026-12-16", "n": "Cohere Parse 5.1", "p": "2.3B", "a": "C", "s": ["co-parse-51-release", "co-parse-51-doc"], "note": "专业文档视觉语言模型，支持 80 种语言、8K 上下文，将页面图像转为含视觉元素边界框的结构化 Markdown；同日 API 上线，未公开权重。"},
@@ -293,6 +312,7 @@
     {"b": "I", "d": "2026-12-03", "n": "MiniMax M4", "p": "2.74T · A66B", "a": "C", "s": ["minimax-m4-repo", "minimax-m4-api", "minimax-m4-available"], "note": "12 月 3 日已可通过 API 使用；原生多模态 MoE，1M 上下文，采用 MSA2 与 MFlashKV。官方计划开放权重。"},
     {"b": "G", "d": "2026-12-03", "n": "MedGemma 2", "p": "E4B / 26B · A4B", "a": "W", "s": ["medgemma2-release", "medgemma2-card"], "note": "基于 Gemma 4 的医疗多模态语言模型；两个尺寸同日开放权重，支持医疗推理、文本生成及工具调用。E 为有效参数量；采用 HAI-DEF 使用条款。"},
     {"b": "B", "d": "2026-12-01", "n": "Amazon Ergo", "p": "1.1T · A55B", "a": "W", "s": ["amazon-ergo-release", "amazon-ergo-card"], "note": "面向智能体和编程的 MoE 推理模型；同日提供 Bedrock 服务及开放权重，采用 Amazon Ergo Open-Weights License，含使用及部分商业服务限制。"},
+    {"b": "N", "d": "2026-12", "n": "Kumo-Labs Tabular Language Predictor (TLP)", "p": "4.21B", "a": "W", "s": ["nv-kumo-tlp-doc", "nv-kumo-tlp-release", "nv-kumo-tlp-history"], "note": "基于 Nemotron 3 Nano 4B 与 Kumo Tabular 编码器联合训练的表格-语言模型，输出类别概率而非通用文本；官方标称 4.21B。12 月 8 日为现存 HF 权重提交日期，12 月 15 日发布技术公告；编码器等采用 OpenMDW 1.1，语言模型及 tokenizer 采用 NVIDIA Nemotron Open Model License。"},
     {"b": "J", "d": "2026-11-30", "n": "Step 5", "p": "—", "a": "C", "s": ["step5-final-release", "step5-gateway-release"], "note": "正式版相对 Preview 有实质性后训练改进；11 月 30 日已通过 Vercel AI Gateway 对外可用，12 月 1 日厂商正式发布。正式版权重及参数规模尚未由厂商明确核实，不沿用 Preview 参数。"},
     {"b": "P", "d": "2026-11-24", "n": "Ling-3.2-air", "p": "124B · A5.5B", "a": "W", "s": ["ant-ling-3-2-air", "ant-air-date"], "note": "官方模型卡参数；采用对外发布公告日期，仓库登记可能提前。"},
     {"b": "U", "d": "2026-11-24", "n": "Hy-MT3", "p": "1.8B / 7B / 30B · A3B", "a": "W", "s": ["hy-mt3-card"], "note": "第三代多语言翻译模型，支持 102 种语言；三种尺寸同日开放权重，Apache 2.0。"},
@@ -684,7 +704,7 @@
     {"b": "Q", "d": "2024-09-19", "n": "Qwen2.5-Math", "p": "1.5B / 7B / 72B", "a": "W", "s": ["q25"], "note": ""},
     {"b": "Q", "d": "2024-09-19", "n": "Qwen2.5", "p": "0.5B / 1.5B / 3B / 7B / 14B / 32B / 72B", "a": "W", "s": ["q25"], "note": ""},
     {"b": "O", "d": "2024-09-12", "n": "o1-preview / mini", "p": "—", "a": "C", "s": ["o", "ot"], "note": ""},
-    {"b": "G", "d": "2024-09-12", "n": "DataGemma", "p": "2B", "a": "W", "s": ["gem"], "note": ""},
+    {"b": "G", "d": "2024-09-12", "n": "DataGemma", "p": "27B", "a": "W", "s": ["gem", "g-datagemma-research"], "note": "Google Research 确认 RIG、RAG 两款公开模型均基于 Gemma 2 27B 全量微调，用于从 Data Commons 检索可靠统计数据。"},
     {"b": "D", "d": "2024-09-05", "n": "DeepSeek-V2.5", "p": "236B · A21B", "a": "W", "s": ["d", "dh"], "note": ""},
     {"b": "F", "d": "2024-09", "n": "Mistral Small 2", "p": "22B", "a": "W", "s": ["mf", "mfh"], "note": ""},
     {"b": "F", "d": "2024-09", "n": "Pixtral 12B", "p": "12B", "a": "W", "s": ["mf", "mfh"], "note": ""},
