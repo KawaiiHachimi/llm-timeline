@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,8 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "ant-ling33-api": ["蚂蚁百灵开放平台 · Ling-3.3-flash API 上线（2026-12-26）", "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"],
+    "kimi-k32-flash-ark": ["火山方舟 Agent Plan 企业版 · Kimi K3.2 Flash 上线（2026-12-23）", "https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-enterprise-model-release"],
     "ant-ling33-card": ["inclusionAI · Ling-3.3-flash 官方模型卡", "https://huggingface.co/inclusionAI/Ling-3.3-flash"],
     "ant-ling33-history": ["inclusionAI · Ling-3.3-flash 权重与首发模型卡提交记录", "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main"],
     "hy41-flash-card": ["Tencent · Hy4.1-flash 官方模型卡及权重", "https://huggingface.co/tencent/Hy4.1-flash"],
@@ -330,13 +332,13 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
-    {"b": "P", "d": "2026-12-25", "n": "Ling-3.3-flash", "p": "560B · A25B", "a": "W", "s": ["ant-ling33-card", "ant-ling33-history"], "note": "原生多模态 MoE，支持文本、图像和视频输入，1M 上下文，强化科学推理和复杂任务。12 月 24 日权重上传，12 月 25 日首发模型卡及 Day-0 部署说明公开；采用官方标称 560B · A25B，MIT。"},
+    {"b": "P", "d": "2026-12-25", "n": "Ling-3.3-flash", "p": "560B · A25B", "a": "W", "s": ["ant-ling33-card", "ant-ling33-history", "ant-ling33-api"], "note": "原生多模态 MoE，支持文本、图像和视频输入，1M 上下文，强化科学推理和复杂任务。12 月 24 日权重上传，12 月 25 日首发模型卡及 Day-0 部署说明公开；12 月 26 日官方宣布开源并上线百灵 API（文本、图片输入）。采用官方标称 560B · A25B，MIT。"},
     {"b": "U", "d": "2026-12-24", "n": "Hy4.1 flash", "p": "220B · A12B", "a": "W", "s": ["hy41-flash-card", "hy41-flash-log", "hy41-flash-announcement"], "note": "12 月 24 日正式公开权重及 API（原调用标识不变）；此前曾开放白名单公测报名。实质后训练升级，强化办公、前端编程和电脑操作；支持文本、图像输入与文本输出，1M 上下文。采用官方标称总参（含 64B Engram），Tencent Hy License。"},
     {"b": "P", "d": "2026-12-24", "n": "Uni-Merge-Qwen3.5-0.8B-General-10in1 / DomainMix-16in1", "p": "0.8B", "a": "W", "s": ["ant-unimerge-release", "ant-unimerge-08b-general", "ant-unimerge-08b-domain"], "note": "基于 Qwen3.5-0.8B，分别合并 10 个通用专家与 16 个通用及垂直专家，形成实质不同的 BF16 多模态模型；两个完整权重均于 12 月 24 日 UTC 提交（DomainMix 为北京时间 12 月 25 日）。Apache 2.0；采用官方系列标称尺寸。"},
     {"b": "P", "d": "2026-12-23", "n": "Agent-Venus", "p": "35B · A3B / 125B · A6B", "a": "W", "s": ["ant-venus-release", "ant-venus-35b", "ant-venus-125b"], "note": "蚂蚁 Venus 团队的多模态 MoE 智能体模型，分别基于 Qwen4-35B-A3B 和 Qwen3.8-Flash-Next 后训练，支持工具调用、编程、文件、浏览器和电脑操作；两种完整权重 12 月 23 日发布，35B 为 Apache 2.0，125B 为 Qwen Community License 1.0。官方标称参数。"},
     {"b": "P", "d": "2026-12-23", "n": "Uni-Merge-Qwen3.5-DomainMix-16in1", "p": "2B / 4B / 9B", "a": "W", "s": ["ant-unimerge-release", "ant-unimerge-2b-domain", "ant-unimerge-4b-domain", "ant-unimerge-9b-domain"], "note": "免训练合并 16 个通用及垂直领域语言和多模态专家，覆盖推理、编程、视觉理解和医疗等任务；2B、4B、9B 三种完整 BF16 权重于 12 月 23 日提交。采用官方系列标称尺寸；具体许可见各模型卡。"},
     {"b": "N", "d": "2026-12-22", "n": "Nemotron-Labs Dory2.0 4B", "p": "4B", "a": "W", "s": ["n-dory20-release", "n-dory20-card"], "note": "同日正式发布并开放权重，采用 Gated DeltaProduct 与注意力混合架构、Elastic Latent Recurrence 训练；循环复用层以调节推理计算而不增加参数，256K 上下文。OpenMDW 1.1；NVFP4 与 GGUF 不另列。"},
-    {"b": "K", "d": "2026-12-22", "n": "Kimi K3.2 Flash", "p": "—", "a": "C", "s": ["moonshot-k32-flash-launch", "moonshot-k32-flash-blog"], "note": "12 月 22 日开始向 Kimi Work、Kimi Code、网页及 App 用户开放；首款 Flash 模型，支持原生图片和视频输入、1M 上下文，面向日常高频推理、编程、文档和智能体任务。API 及权重计划后续开放，未披露参数。"},
+    {"b": "K", "d": "2026-12-22", "n": "Kimi K3.2 Flash", "p": "—", "a": "C", "s": ["moonshot-k32-flash-launch", "moonshot-k32-flash-blog", "kimi-k32-flash-ark"], "note": "12 月 22 日开始向 Kimi Work、Kimi Code、网页及 App 用户开放；首款 Flash 模型，支持原生图片和视频输入、1M 上下文，面向日常高频推理、编程、文档和智能体任务。12 月 23 日上线火山方舟 Agent Plan 企业版；月之暗面自有 API 和权重尚未开放，未披露参数。"},
     {"b": "P", "d": "2026-12-22", "n": "Uni-Merge-Qwen3.5-General-10in1", "p": "2B / 4B / 9B", "a": "W", "s": ["ant-unimerge-release", "ant-unimerge-2b-general", "ant-unimerge-4b-general", "ant-unimerge-9b-general"], "note": "免训练合并 10 个通用领域语言和多模态专家，强化数学推理、编程、OCR 及 GUI 理解；2B、4B、9B 三种完整 BF16 权重于 12 月 22 日提交。采用官方系列标称尺寸；具体许可见各模型卡。"},
     {"b": "O", "d": "2026-12-21", "n": "GPT-6.2 Cyber", "p": "—", "a": "C", "s": ["o-gpt62-cyber-release", "o-gpt62-cyber-card"], "note": "专用网络安全研究模型，12 月 21 日面向获额外批准的 Daybreak Red 机构开放有限访问，包括 Amazon Bedrock；非通用公开访问。未披露参数或开放权重。"},
     {"b": "A", "d": "2026-12-21", "n": "Claude Opus 5.6", "p": "—", "a": "C", "s": ["a-claude56-launch", "a-opus56-card"], "note": "同日 Claude 与 Claude API 正式上线；支持文本及图像输入、文本输出，1M 上下文、128K 最大输出及自适应推理，强化视觉空间推理和编程。未披露参数或开放权重。"},
