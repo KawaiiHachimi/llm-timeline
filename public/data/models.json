@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,9 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "ant-unimerge-35b-card": ["inclusionAI · Uni-Merge-Qwen4-35B-A3B-General-10in1 官方模型卡及完整权重", "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"],
+    "ant-unimerge-35b-history": ["inclusionAI · Uni-Merge-Qwen4-35B-A3B-General-10in1 完整权重提交（2026-12-27）", "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/commit/b20861ebb5ecebb80a0de91c27eef11001f91f72"],
+    "t-seed-evolving-log": ["火山方舟 · Seed-Evolving 官方版本动态（2026-12-16）", "https://console.volcengine.com/ark/region%3Acn-beijing/docs/latest-model"],
     "ant-ling33-api": ["蚂蚁百灵开放平台 · Ling-3.3-flash API 上线（2026-12-26）", "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"],
     "kimi-k32-flash-ark": ["火山方舟 Agent Plan 企业版 · Kimi K3.2 Flash 上线（2026-12-23）", "https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-enterprise-model-release"],
     "ant-ling33-card": ["inclusionAI · Ling-3.3-flash 官方模型卡", "https://huggingface.co/inclusionAI/Ling-3.3-flash"],
@@ -332,6 +335,7 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
+    {"b": "P", "d": "2026-12-27", "n": "Uni-Merge-Qwen4-35B-A3B-General-10in1", "p": "35B · A3B", "a": "W", "s": ["ant-unimerge-35b-card", "ant-unimerge-35b-history", "qwen4-35b-card"], "note": "基于 Qwen4-35B-A3B，以 CalibFlow 免训练融合 3 个完整 BF16 专家与 7 个 LoRA 或专用适配器，形成新的多模态稀疏 MoE 模型，强化推理、编程及工具调用。12 月 27 日完整 BF16 权重公开，Apache 2.0；采用官方基座标称参数，不叠加 N-gram embedding 与 MTP。GGUF 量化版不另列。"},
     {"b": "P", "d": "2026-12-25", "n": "Ling-3.3-flash", "p": "560B · A25B", "a": "W", "s": ["ant-ling33-card", "ant-ling33-history", "ant-ling33-api"], "note": "原生多模态 MoE，支持文本、图像和视频输入，1M 上下文，强化科学推理和复杂任务。12 月 24 日权重上传，12 月 25 日首发模型卡及 Day-0 部署说明公开；12 月 26 日官方宣布开源并上线百灵 API（文本、图片输入）。采用官方标称 560B · A25B，MIT。"},
     {"b": "U", "d": "2026-12-24", "n": "Hy4.1 flash", "p": "220B · A12B", "a": "W", "s": ["hy41-flash-card", "hy41-flash-log", "hy41-flash-announcement"], "note": "12 月 24 日正式公开权重及 API（原调用标识不变）；此前曾开放白名单公测报名。实质后训练升级，强化办公、前端编程和电脑操作；支持文本、图像输入与文本输出，1M 上下文。采用官方标称总参（含 64B Engram），Tencent Hy License。"},
     {"b": "P", "d": "2026-12-24", "n": "Uni-Merge-Qwen3.5-0.8B-General-10in1 / DomainMix-16in1", "p": "0.8B", "a": "W", "s": ["ant-unimerge-release", "ant-unimerge-08b-general", "ant-unimerge-08b-domain"], "note": "基于 Qwen3.5-0.8B，分别合并 10 个通用专家与 16 个通用及垂直专家，形成实质不同的 BF16 多模态模型；两个完整权重均于 12 月 24 日 UTC 提交（DomainMix 为北京时间 12 月 25 日）。Apache 2.0；采用官方系列标称尺寸。"},
@@ -354,6 +358,7 @@
     {"b": "G", "d": "2026-12-16", "n": "Gemini Live 1 / Gemini Live Duplex 1", "p": "—", "a": "C", "s": ["g-gemini-live-dec16", "g-gemini-live-duplex-card"], "note": "同日开放 AI Studio 和 Live Interactions API；支持实时音频、视频和文本。Live 1 面向多语言实时对话，Duplex 1 可同时听、看、说。"},
     {"b": "H", "d": "2026-12-16", "n": "Cohere Parse 5.1", "p": "2.3B", "a": "C", "s": ["co-parse-51-release", "co-parse-51-doc"], "note": "专业文档视觉语言模型，支持 80 种语言、8K 上下文，将页面图像转为含视觉元素边界框的结构化 Markdown；同日 API 上线，未公开权重。"},
     {"b": "G", "d": "2026-12-16", "n": "Gemini Titanium", "p": "—", "a": "C", "s": ["g-titanium-release", "g-fairwind"], "note": "面向网络安全防御的专用推理模型；12 月 16 日正式发布并向 Fairwind Beacon 获批合作方开放，非通用公开访问，未开放权重或披露参数。"},
+    {"b": "T", "d": "2026-12-16", "n": "Seed-Evolving", "p": "—", "a": "C", "s": ["t-seed-evolving-log", "t-ark-dec26-release"], "note": "12 月 16 日实质版本升级，原 API ID doubao-seed-evolving 不变；首次新增音频输入，可统一理解文本、图像、视频和音频，增强专业办公、创作及智能体任务编排。该系列 6 月 23 日首发，本条记录为新增输入模态的版本升级，未披露参数或开放权重。"},
     {"b": "G", "d": "2026-12-15", "n": "Gemini Decision 2", "p": "—", "a": "C", "s": ["g-gemini-decision-2"], "note": "开放 Gemini Decisions API；支持文本、图像、音视频与 PDF，对预设选项一次输出概率，不生成通用文本。"},
     {"b": "N", "d": "2026-12-15", "n": "NVIDIA Nemotron 3.5 Decision", "p": "8.49B", "a": "W", "s": ["nv35-decision-card", "nv35-decision-release"], "note": "官方定位为 8B 专用决策模型，模型卡标称总参数 8.49B；基于 Ministral 3 稠密 Transformer，128K 输入，输出结构化决策、概率和评分；BF16 与 NVFP4 同日发布，OpenMDW 1.1。非通用文本生成模型。"},
     {"b": "U", "d": "2026-12-15", "n": "Youtu-VL2.0-32B-A4B-Base", "p": "32B · A4B", "a": "W", "s": ["tencent-youtu-vl2-card", "tencent-youtu-vl2-release"], "note": "腾讯优图原生多模态 MoE 基座模型，256K 上下文，支持文本与视觉输入、文本续写；采用官方标称参数。12 月 15 日首次提交公开权重，Youtu-VL 许可证。"},
