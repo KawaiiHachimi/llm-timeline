@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,13 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "ant-dtocr10-card": ["inclusionAI · DT-OCR-1.0 官方模型卡与标称参数", "https://huggingface.co/inclusionAI/DT-OCR-1.0"],
+    "ant-dtocr10-release": ["Ant Digital Technologies · DT-OCR-1.0 官方发布记录与开源代码", "https://github.com/ant-research/DT-OCR"],
+    "moonshot-k32-flash-api": ["Kimi API 开放平台 · K3.2 Flash 模型上线日志", "https://platform.kimi.com/docs/changelog"],
+    "g-helium-announcement": ["Google · Introducing Gemini Helium（含 12 月 23 日 cyber 配置开放说明）", "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"],
+    "glm-legal-announcement": ["Z.ai · GLM-Legal 官方研究发布与试用申请（2026-10-12）", "https://z.ai/blog/glm-legal"],
+    "glm-legal-autoclaw": ["智谱 AutoClaw · GLM-5.3-flashX-Legal 正式上线（2026-10-28）", "https://autoclaw.z.ai/cn/blog/model/GLM-5.3-FlashX-Legal/"],
+    "glm-legal-doc": ["智谱AI开放文档 · GLM-5.3-FlashX-Legal 官方模型介绍", "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash"],
     "ant-unimerge-35b-card": ["inclusionAI · Uni-Merge-Qwen4-35B-A3B-General-10in1 官方模型卡及完整权重", "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1"],
     "ant-unimerge-35b-history": ["inclusionAI · Uni-Merge-Qwen4-35B-A3B-General-10in1 完整权重提交（2026-12-27）", "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/commit/b20861ebb5ecebb80a0de91c27eef11001f91f72"],
     "t-seed-evolving-log": ["火山方舟 · Seed-Evolving 官方版本动态（2026-12-16）", "https://console.volcengine.com/ark/region%3Acn-beijing/docs/latest-model"],
@@ -335,6 +342,7 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
+    {"b": "P", "d": "2026-12-28", "n": "DT-OCR-1.0", "p": "0.8B", "a": "W", "s": ["ant-dtocr10-card", "ant-dtocr10-release"], "note": "蚂蚁数科基于 Qwen3.5 微调的文档视觉语言模型，支持文本识别、表格结构及数学公式转写；配合独立版面模型可输出 Markdown（含 HTML 表格、LaTeX 公式）及结构化 JSON。官方版本日志标注 12 月 21 日的 1.0 工具链发布，12 月 28 日公开源码和完整 BF16 权重，按可核实的公开可用日期收录。采用识别模型官方标称 0.8B，不累加独立版面模型；Apache 2.0。"},
     {"b": "P", "d": "2026-12-27", "n": "Uni-Merge-Qwen4-35B-A3B-General-10in1", "p": "35B · A3B", "a": "W", "s": ["ant-unimerge-35b-card", "ant-unimerge-35b-history", "qwen4-35b-card"], "note": "基于 Qwen4-35B-A3B，以 CalibFlow 免训练融合 3 个完整 BF16 专家与 7 个 LoRA 或专用适配器，形成新的多模态稀疏 MoE 模型，强化推理、编程及工具调用。12 月 27 日完整 BF16 权重公开，Apache 2.0；采用官方基座标称参数，不叠加 N-gram embedding 与 MTP。GGUF 量化版不另列。"},
     {"b": "P", "d": "2026-12-25", "n": "Ling-3.3-flash", "p": "560B · A25B", "a": "W", "s": ["ant-ling33-card", "ant-ling33-history", "ant-ling33-api"], "note": "原生多模态 MoE，支持文本、图像和视频输入，1M 上下文，强化科学推理和复杂任务。12 月 24 日权重上传，12 月 25 日首发模型卡及 Day-0 部署说明公开；12 月 26 日官方宣布开源并上线百灵 API（文本、图片输入）。采用官方标称 560B · A25B，MIT。"},
     {"b": "U", "d": "2026-12-24", "n": "Hy4.1 flash", "p": "220B · A12B", "a": "W", "s": ["hy41-flash-card", "hy41-flash-log", "hy41-flash-announcement"], "note": "12 月 24 日正式公开权重及 API（原调用标识不变）；此前曾开放白名单公测报名。实质后训练升级，强化办公、前端编程和电脑操作；支持文本、图像输入与文本输出，1M 上下文。采用官方标称总参（含 64B Engram），Tencent Hy License。"},
@@ -342,7 +350,7 @@
     {"b": "P", "d": "2026-12-23", "n": "Agent-Venus", "p": "35B · A3B / 125B · A6B", "a": "W", "s": ["ant-venus-release", "ant-venus-35b", "ant-venus-125b"], "note": "蚂蚁 Venus 团队的多模态 MoE 智能体模型，分别基于 Qwen4-35B-A3B 和 Qwen3.8-Flash-Next 后训练，支持工具调用、编程、文件、浏览器和电脑操作；两种完整权重 12 月 23 日发布，35B 为 Apache 2.0，125B 为 Qwen Community License 1.0。官方标称参数。"},
     {"b": "P", "d": "2026-12-23", "n": "Uni-Merge-Qwen3.5-DomainMix-16in1", "p": "2B / 4B / 9B", "a": "W", "s": ["ant-unimerge-release", "ant-unimerge-2b-domain", "ant-unimerge-4b-domain", "ant-unimerge-9b-domain"], "note": "免训练合并 16 个通用及垂直领域语言和多模态专家，覆盖推理、编程、视觉理解和医疗等任务；2B、4B、9B 三种完整 BF16 权重于 12 月 23 日提交。采用官方系列标称尺寸；具体许可见各模型卡。"},
     {"b": "N", "d": "2026-12-22", "n": "Nemotron-Labs Dory2.0 4B", "p": "4B", "a": "W", "s": ["n-dory20-release", "n-dory20-card"], "note": "同日正式发布并开放权重，采用 Gated DeltaProduct 与注意力混合架构、Elastic Latent Recurrence 训练；循环复用层以调节推理计算而不增加参数，256K 上下文。OpenMDW 1.1；NVFP4 与 GGUF 不另列。"},
-    {"b": "K", "d": "2026-12-22", "n": "Kimi K3.2 Flash", "p": "—", "a": "C", "s": ["moonshot-k32-flash-launch", "moonshot-k32-flash-blog", "kimi-k32-flash-ark"], "note": "12 月 22 日开始向 Kimi Work、Kimi Code、网页及 App 用户开放；首款 Flash 模型，支持原生图片和视频输入、1M 上下文，面向日常高频推理、编程、文档和智能体任务。12 月 23 日上线火山方舟 Agent Plan 企业版；月之暗面自有 API 和权重尚未开放，未披露参数。"},
+    {"b": "K", "d": "2026-12-22", "n": "Kimi K3.2 Flash", "p": "—", "a": "C", "s": ["moonshot-k32-flash-launch", "moonshot-k32-flash-blog", "kimi-k32-flash-ark", "moonshot-k32-flash-api"], "note": "12 月 22 日开始向 Kimi Work、Kimi Code、网页及 App 用户开放；首款 Flash 模型，支持原生图片和视频输入、1M 上下文，面向日常高频推理、编程、文档和智能体任务。12 月 23 日上线火山方舟 Agent Plan 企业版；12 月 28 日月之暗面宣布自有 API（kimi-k3.2-flash）上线，支持五档推理强度。未开放权重，未披露参数。"},
     {"b": "P", "d": "2026-12-22", "n": "Uni-Merge-Qwen3.5-General-10in1", "p": "2B / 4B / 9B", "a": "W", "s": ["ant-unimerge-release", "ant-unimerge-2b-general", "ant-unimerge-4b-general", "ant-unimerge-9b-general"], "note": "免训练合并 10 个通用领域语言和多模态专家，强化数学推理、编程、OCR 及 GUI 理解；2B、4B、9B 三种完整 BF16 权重于 12 月 22 日提交。采用官方系列标称尺寸；具体许可见各模型卡。"},
     {"b": "O", "d": "2026-12-21", "n": "GPT-6.2 Cyber", "p": "—", "a": "C", "s": ["o-gpt62-cyber-release", "o-gpt62-cyber-card"], "note": "专用网络安全研究模型，12 月 21 日面向获额外批准的 Daybreak Red 机构开放有限访问，包括 Amazon Bedrock；非通用公开访问。未披露参数或开放权重。"},
     {"b": "A", "d": "2026-12-21", "n": "Claude Opus 5.6", "p": "—", "a": "C", "s": ["a-claude56-launch", "a-opus56-card"], "note": "同日 Claude 与 Claude API 正式上线；支持文本及图像输入、文本输出，1M 上下文、128K 最大输出及自适应推理，强化视觉空间推理和编程。未披露参数或开放权重。"},
@@ -350,7 +358,7 @@
     {"b": "O", "d": "2026-12-21", "n": "GPT-Ada", "p": "—", "a": "C", "s": ["o-gpt-ada-launch", "o-gpt-ada-card"], "note": "同日通过 OpenAI Voyager 向获邀并通过资格审查的企业及研究机构开放有限预览，非通用公开访问；支持文本、图像及音频输入、文本输出；面向复杂编程、工程与科学研究。未披露参数或开放权重。"},
     {"b": "P", "d": "2026-12-21", "n": "FineRich", "p": "4B / 8B / 27B", "a": "W", "s": ["ant-finerich-4b", "ant-finerich-8b", "ant-finerich-27b", "ant-finerich-paper"], "note": "面向富文本图像的视觉语言模型，支持文档、图表、表格、网页等的问答、定位、识别与结构化解析；经区域到图像自蒸馏及多任务 GRPO 训练。4B、8B、27B 三种权重均于 12 月 21 日首次公开；采用论文标称参数。"},
     {"b": "O", "d": "2026-12-18", "n": "GPT-Live-1.2", "p": "—", "a": "C", "s": ["o-gpt-live12-release", "o-gpt-live12-card"], "note": "同日 ChatGPT 与 API 上线；具备原生全双工视频和音频理解，可在实时语音交互中同时观察视频、倾听和回应，并委派复杂任务；仅支持音频的 Quip 不单列。"},
-    {"b": "G", "d": "2026-12-18", "n": "Gemini Helium", "p": "—", "a": "C", "s": ["g-helium-api", "g-helium-card"], "note": "同日 Gemini API 免费及付费层 GA；由 Gemini 4 Hydrogen 改进，支持文本、图像、音频和视频输入，1M 上下文，五档思考强度，强化高吞吐编程和智能体任务。"},
+    {"b": "G", "d": "2026-12-18", "n": "Gemini Helium", "p": "—", "a": "C", "s": ["g-helium-api", "g-helium-card", "g-helium-announcement"], "note": "同日 Gemini API 免费及付费层 GA；由 Gemini 4 Hydrogen 改进，支持文本、图像、音频和视频输入，1M 上下文，五档思考强度，强化高吞吐编程和智能体任务。12 月 23 日向获批 Fairwind 账号开放 Gemini Helium for cyber 防御工作配置，不另计新模型。"},
     {"b": "M", "d": "2026-12-18", "n": "Muse Glimmer 1.5", "p": "30B", "a": "W", "s": ["meta-glimmer15-release", "meta-glimmer15-card"], "note": "同日开放 BF16 权重（Apache 2.0）；稠密多模态模型，支持文本、图像及视频输入，文本输出，1M+ 上下文，强化本地智能体及编程。采用发布公告标称 30B，模型卡列出含视觉编码器 29.6B；量化版本和 drafter 不另列。"},
     {"b": "N", "d": "2026-12-18", "n": "Nemotron-Labs Cascade-3-30B-A3B", "p": "30B · A3B", "a": "W", "s": ["nv-cascade3-card", "nv-cascade3-release"], "note": "基于 Nemotron 3 Nano 30B-A3B Base 后训练，采用 Cascade RL 与多领域 on-policy 蒸馏，强化智能体编程、通用工具调用与推理；1M 上下文，OpenMDW 1.1。同日首次公开权重。"},
     {"b": "Y", "d": "2026-12-18", "n": "LongCat-2.6-Flash-Preview", "p": "—", "a": "C", "s": ["lc26flash-launch", "lc26flash-log", "lc26flash-api", "lc26flash-vision"], "note": "同日美团 LongCat API 上线，面向低时延智能体和编程任务；支持文本、图片和视频输入；支持 OpenAI 与 Anthropic 兼容接口，1M 上下文、256K 最大输出。官方发布公告同时提供网页聊天入口；未开放权重，参数未披露。"},
@@ -416,7 +424,7 @@
     {"b": "M", "d": "2026-10-12", "n": "Muse Wonder / Wonder Full", "p": "—", "a": "C", "s": ["m", "mt"], "note": ""},
     {"b": "A", "d": "2026-10-07", "n": "Claude Haiku 5.5", "p": "—", "a": "C", "s": ["a"], "note": ""},
     {"b": "F", "d": "2026-10-06", "n": "Mistral Large 4 (Le Chonk)", "p": "1T · A52B", "a": "W", "s": ["mf", "mfh", "mf4"], "note": "API 预览 10 月 6 日；权重 10 月 29 日公开。"},
-    {"b": "Z", "d": "2026-10", "n": "GLM-5.3-FlashX-Legal", "p": "320B · A18B（报道）", "a": "C", "s": ["zt"], "note": "报道中参数口径，未独立确认"},
+    {"b": "Z", "d": "2026-10", "n": "GLM-5.3-FlashX-Legal", "p": "—", "a": "C", "s": ["glm-legal-announcement", "glm-legal-autoclaw", "glm-legal-doc"], "note": "又称 GLM-Legal，基于 GLM-5.3-Flash 进行法律领域中期训练和后训练。10 月 12 日官宣并开放 API 试用申请，10 月 28 日官方确认 AutoClaw 正式上线；未披露法律专用版本独立标称参数或公开权重。"},
     {"b": "P", "d": "2026-10", "n": "Ling-3.1-flash-1019", "p": "560B · A25B", "a": "W", "s": ["ant-ling-3-1-flash-1019", "ant-hf"], "note": "后训练升级版，参数采用官方标称；仅确认发布月份。"},
     {"b": "P", "d": "2026-10", "n": "Ling-3.0-flash-Sante", "p": "124B · A5.1B", "a": "W", "s": ["ant-ling-3-0-flash-sante", "ant-hf"], "note": "医疗增强模型；仅确认发布月份。"},
     {"b": "S", "d": "2026-10", "n": "Aion 1.0 Instruct", "p": "2.3B", "a": "W", "s": ["ms-aion-release", "ms-aion-card"], "note": "10 月提供开发者测试包，随后开放权重；面向 Windows 与 Edge 的端侧语言模型，32K 上下文；MIT。"},
