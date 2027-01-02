@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "brands": {
     "O": {"n": "OpenAI", "s": "ChatGPT / GPT", "r": "US", "c": "#15967b"},
     "A": {"n": "Anthropic", "s": "Claude", "r": "US", "c": "#ce7849"},
@@ -26,6 +26,15 @@
     "P": {"n": "Ant Group", "s": "蚂蚁百灵 / Ling · Ring · Ming", "r": "CN", "c": "#2571ad"}
   },
   "sources": {
+    "x-grok5-launch": ["SpaceXSI · Introducing Grok 5（正式 Beta 发布及 Grok 4.5 / 4.7 / 5 标称总参数）", "https://spacexsi.com/news/grok-5"],
+    "x-grok5-beta-doc": ["SpaceXSI · Grok 5 Beta 官方 API 文档", "https://docs.grok.com/developers/grok-5-beta"],
+    "x-grok47-guide": ["SpaceXSI · Grok 4.7 官方开发者指南（Fast 为同一模型）", "https://docs.grok.com/developers/grok-4-7"],
+    "ant-unimerge-27b-card": ["inclusionAI · Uni-Merge-Qwen3.8-27B-General-10in1 官方模型卡", "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1"],
+    "ant-unimerge-27b-history": ["inclusionAI · Uni-Merge-Qwen3.8-27B-General-10in1 完整 BF16 权重提交（2026-12-31 UTC）", "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1/commit/9ebcb2e5f6f21f941bc9b8d2eede425be7035ba9"],
+    "ant-venus-omni15-card": ["inclusionAI · Realtime-Venus-Omni-1.5 官方模型卡", "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5"],
+    "ant-venus-omni15-release": ["inclusionAI · Realtime-Venus-Omni-1.5 完整权重发布提交（2026-12-31）", "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5/commit/be0daebf7e4020d5bd3803f31059f7c501e51881"],
+    "ant-singguard-rsi-card": ["inclusionAI · SingGuard-RSI-4B 官方模型卡", "https://huggingface.co/inclusionAI/SingGuard-RSI-4B"],
+    "ant-singguard-rsi-release": ["inclusionAI · SingGuard-RSI-4B 模型卡与推理封装发布提交（2026-12-31）", "https://huggingface.co/inclusionAI/SingGuard-RSI-4B/commit/a0b65c4900196e1779ba1e43a08c941ef6489fc6"],
     "ant-llada30-air-card": ["inclusionAI · LLaDA3.0-Air-Preview 官方模型卡及完整权重", "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"],
     "ant-llada30-air-history": ["inclusionAI · LLaDA3.0-Air-Preview 完整权重提交（2026-12-30）", "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/commit/04c7c7c0e05ca6d352e6e69b7ec72f3a5acca951"],
     "ant-unimerge-embodied9b-card": ["inclusionAI · Uni-Merge-Qwen3.5-9B-Embodied-9in1 官方模型卡及完整权重", "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1"],
@@ -346,6 +355,10 @@
     "ms-mai-cyber1-release": ["Microsoft AI · 2026 年 7 月 MAI 模型进展", "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/"]
   },
   "rows": [
+    {"b": "X", "d": "2026-12-31", "n": "Grok 5 Beta", "p": "1.8T", "a": "C", "s": ["x-grok5-launch", "x-grok5-beta-doc"], "note": "12 月 31 日官方发布 Beta，向获准用户和选定企业团队开放，非全面可用；API 标识 grok-5-beta，支持文本、图像输入及文本输出，576K 上下文，强化编程、工程和智能体任务。官方标称 1.8T 循环式 Transformer，未披露激活参数或开放权重。"},
+    {"b": "P", "d": "2026-12-31", "n": "Uni-Merge-Qwen3.8-27B-General-10in1", "p": "27B", "a": "W", "s": ["ant-unimerge-27b-card", "ant-unimerge-27b-history", "ant-unimerge-release"], "note": "基于 Qwen3.8-27B，采用 TR-CalibFlow 免训练合并 5 个语言及 5 个多模态专家的完整 BF16 权重，强化推理、编程、工具调用及视觉理解。12 月 31 日 UTC（北京时间 1 月 1 日）完整 BF16 权重公开，Apache 2.0；采用官方系列标称尺寸，GGUF 量化版不另列。"},
+    {"b": "P", "d": "2026-12-31", "n": "Realtime-Venus-Omni-1.5", "p": "9B", "a": "W", "s": ["ant-venus-omni15-card", "ant-venus-omni15-release"], "note": "蚂蚁 Venus 团队与清华大学的原生多模态交互模型，在 MiniCPM-o 4.5 上后训练；支持离线对话与全双工音视频理解、文本及可选语音输出，500ms 流式分块及原生工具调用。12 月 31 日发布完整权重，Apache 2.0；模型卡官方标称 9B。"},
+    {"b": "P", "d": "2026-12-31", "n": "SingGuard-RSI-4B", "p": "5.17B", "a": "W", "s": ["ant-singguard-rsi-card", "ant-singguard-rsi-release"], "note": "基于 Qwen3.5-4B 的 System-1 决策模型（发布检查点 SingGuard-RSI-Base），一次前向输出策略违背概率，支持通用结构化选择、内容及智能体安全判定，不生成通用文本。12 月 29 日上传权重，12 月 31 日公开模型卡及推理封装；Apache 2.0。官方模型卡标称完整复合检查点 5.17B（含未使用视觉塔），语言主干 4.21B。"},
     {"b": "P", "d": "2026-12-30", "n": "LLaDA3.0-Air-Preview", "p": "124B · A5.5B", "a": "W", "s": ["ant-llada30-air-card", "ant-llada30-air-history"], "note": "在 Ling-3.2-Air 上联合训练自回归与块扩散目标的视觉语言 MoE 模型，支持文本、图像输入及文本输出；共享主干进行自投机解码，覆盖推理、编程和工具调用。原生 256K 上下文，可通过 YaRN 扩展至 1M。12 月 30 日公开完整 BF16 权重，MIT；参数采用官方模型卡明示的基座标称，不叠加修正头。"},
     {"b": "P", "d": "2026-12-30", "n": "Uni-Merge-Qwen3.5-9B-Embodied-9in1", "p": "9B", "a": "W", "s": ["ant-unimerge-embodied9b-card", "ant-unimerge-embodied9b-history"], "note": "基于 Qwen3.5-9B，以 CalibFlow 免训练合并 8 个完整 BF16 专家与 1 个 LoRA 专家，强化多模态空间推理、具身感知、指代定位及 GUI 理解；12 月 30 日完整 BF16 权重公开，Apache 2.0。采用官方标称尺寸，GGUF 量化版不另列。"},
     {"b": "P", "d": "2026-12-28", "n": "DT-OCR-1.0", "p": "0.8B", "a": "W", "s": ["ant-dtocr10-card", "ant-dtocr10-release"], "note": "蚂蚁数科基于 Qwen3.5 微调的文档视觉语言模型，支持文本识别、表格结构及数学公式转写；配合独立版面模型可输出 Markdown（含 HTML 表格、LaTeX 公式）及结构化 JSON。官方版本日志标注 12 月 21 日的 1.0 工具链发布，12 月 28 日公开源码和完整 BF16 权重，按可核实的公开可用日期收录。采用识别模型官方标称 0.8B，不累加独立版面模型；Apache 2.0。"},
@@ -445,7 +458,7 @@
     {"b": "A", "d": "2026-09-22", "n": "Claude Opus 5.5", "p": "—", "a": "C", "s": ["a"], "note": ""},
     {"b": "L", "d": "2026-09-22", "n": "MiMo-V2.6-Pro", "p": "1T", "a": "W", "s": ["mimo", "mimoh", "mimo26"], "note": "开放 RL 权重；UltraSpeed 属服务变体。"},
     {"b": "L", "d": "2026-09-22", "n": "MiMo-V2.6-Flash", "p": "309B · A15B", "a": "W", "s": ["mimo", "mimoh", "mimo26f"], "note": ""},
-    {"b": "X", "d": "2026-09-21", "n": "Grok 4.7 / Fast", "p": "—", "a": "C", "s": ["xt", "xdoc"], "note": ""},
+    {"b": "X", "d": "2026-09-21", "n": "Grok 4.7 / Fast", "p": "2.1T", "a": "C", "s": ["xt", "xdoc", "x-grok5-launch", "x-grok47-guide"], "note": "12 月 31 日 Grok 5 官方发布文章训练图表披露其基座标称总参为 2.1T；Fast 是同一模型的加速服务，非独立训练模型。未披露激活参数。"},
     {"b": "J", "d": "2026-09-20", "n": "Step 5 Preview", "p": "600B · A27B", "a": "W", "s": ["step", "stepdates", "step5"], "note": "开放权重发布记录日期；API 预览 9 月 16 日已出现。"},
     {"b": "Q", "d": "2026-09-18", "n": "Qwen3.8-Omni-Flash", "p": "—", "a": "C", "s": ["q"], "note": ""},
     {"b": "Z", "d": "2026-09-18", "n": "GLM-5.3-FlashX", "p": "—", "a": "C", "s": ["zr"], "note": ""},
@@ -485,7 +498,7 @@
     {"b": "O", "d": "2026-07-09", "n": "GPT-5.6 Terra", "p": "—", "a": "C", "s": ["o"], "note": ""},
     {"b": "O", "d": "2026-07-09", "n": "GPT-5.6 Sol", "p": "—", "a": "C", "s": ["o"], "note": ""},
     {"b": "O", "d": "2026-07-09", "n": "GPT-5.6 Luna", "p": "—", "a": "C", "s": ["o"], "note": ""},
-    {"b": "X", "d": "2026-07-08", "n": "Grok 4.5", "p": "—", "a": "C", "s": ["xt"], "note": "首次可用记录，07-16正式介绍"},
+    {"b": "X", "d": "2026-07-08", "n": "Grok 4.5", "p": "1.5T", "a": "C", "s": ["xt", "x-grok5-launch"], "note": "首次可用记录，07-16正式介绍；12 月 31 日 Grok 5 官方发布文章训练图表披露其基座标称总参为 1.5T，未披露激活参数。"},
     {"b": "U", "d": "2026-07-06", "n": "Hy3", "p": "295B · A21B", "a": "W", "s": ["hy", "hy3", "hy3date"], "note": ""},
     {"b": "G", "d": "2026-07", "n": "Gemini 3.6 Flash", "p": "—", "a": "C", "s": ["gb"], "note": ""},
     {"b": "G", "d": "2026-07", "n": "Gemini 3.5 Flash-Lite", "p": "—", "a": "C", "s": ["gb"], "note": ""},
